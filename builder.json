@@ -1,0 +1,17 @@
+{
+  "project": "getting_started_namer",
+  "platform": "ios",
+  "github": {
+    "owner": "Schckrabby",
+    "repo": "getting_started_namer"
+  },
+  "ios": {
+    "path": "ios"
+  },
+  "flutter": {
+    "version": "3.38.5",
+    "watch": {}
+  },
+  "reactNative": {},
+  "mobai": {}
+}
